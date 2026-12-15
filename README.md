@@ -7,7 +7,7 @@ your browser session without copy-paste.
 ## Prerequisites
 
 - Python 3.8+ from [python.org](https://python.org) (not the Microsoft Store stub)
-- Chrome 109+ or Firefox 128+
+- Chrome 121+ or Firefox 128+
 - Windows (WSL supported for consuming files)
 
 ## Quickstart
@@ -26,7 +26,7 @@ the native messaging host in the Windows registry for both Chrome and Firefox.
 | Browser | Steps |
 |---------|-------|
 | Chrome | `chrome://extensions` → Developer mode on → Load unpacked → select the `extension/` folder |
-| Firefox | `about:debugging` → This Firefox → Load Temporary Add-on → navigate into `extension/` → select `manifest-firefox.json` |
+| Firefox | `about:debugging` → This Firefox → Load Temporary Add-on → navigate into `extension/` → select `manifest.json` (Firefox always reads `manifest.json` from the folder, whichever file you pick) |
 
 Chrome extension ID will be `fphbpongnohaamccgpafdbamkibbjnek` (pinned by the key in the manifest).
 

@@ -24,7 +24,11 @@ site config merge, extension ID stability, and the client contract.
 
 **Load extension (Firefox)**
 1. `about:debugging` → "This Firefox" → "Load Temporary Add-on"
-2. Navigate into the `extension/` directory and select `manifest-firefox.json`
+2. Navigate into the `extension/` directory and select `manifest.json`
+   (Firefox loads the folder's `manifest.json` no matter which file is picked, so that
+   file must declare `background.scripts` alongside `background.service_worker`)
+3. For a permanent install, run `build-xpi.ps1` (packages `manifest-firefox.json` as
+   `manifest.json`) and install `cookie-monster.xpi` from about:addons
 
 **Install agent**
 ```powershell
